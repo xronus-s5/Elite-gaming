@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ELITE GAMING — компьютерный клуб</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <header class="header">
+    <a class="logo" href="#home"><span>ELITE</span> GAMING<span class="logo-dot">.</span></a>
+    <nav id="nav">
+      <a href="#home">Главная</a>
+      <a href="#computers">Компьютеры</a>
+      <a href="#prices">Цены</a>
+      <a href="#games">Игры</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="language-switcher" aria-label="Выбор языка"><button type="button" data-lang="ru" class="active" aria-pressed="true">RU</button><button type="button" data-lang="uz" aria-pressed="false">UZ</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    <a class="header-button" href="#prices">Выбрать место <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> ИГРОВОЕ ПРОСТРАНСТВО НОВОГО УРОВНЯ</div>
+        <h1>ИГРАЙ.<br><span>ПОБЕЖДАЙ.</span><br>БУДЬ ЛУЧШИМ.</h1>
+        <p>Добро пожаловать в ELITE GAMING — место, где мощные компьютеры, комфорт и атмосфера настоящего киберспорта встречаются вместе.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#prices">Смотреть цены <span>→</span></a>
+          <a class="btn btn-outline" href="#computers">Наши компьютеры</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>30+</strong><small>ИГРОВЫХ ПК</small></div>
+          <div><strong>24/7</strong><small>РАБОТАЕМ</small></div>
+          <div><strong>240Hz</strong><small>МОНИТОРЫ</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame"></div>
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=1200&q=85" alt="Мощный игровой компьютер с RGB-подсветкой">
+        <div class="image-label"><span class="live-dot"></span> READY TO PLAY</div>
+        <div class="floating-card"><span>FPS BOOST</span><strong>MAX POWER</strong><small>ТВОЯ ИГРА — ТВОИ ПРАВИЛА</small></div>
+      </div>
+      <div class="scroll-hint">ЛИСТАЙ ВНИЗ <span>↓</span></div>
+    </section>
+
+    <section class="section" id="computers">
+      <div class="section-heading">
+        <div><div class="eyebrow">НАШЕ ОБОРУДОВАНИЕ</div><h2>ВЫБИРАЙ СВОЮ <span>МОЩНОСТЬ</span></h2></div>
+        <p>Каждое игровое место подготовлено для плавной игры, быстрой реакции и максимального комфорта.</p>
+      </div>
+      <div class="pc-grid">
+        <article class="pc-card">
+          <img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=900&q=85" alt="Игровой компьютер">
+          <div class="pc-info"><span class="tag">STANDARD</span><h3>STANDARD PC</h3><p>Отличный выбор для ежедневной игры и любимых онлайн-сражений.</p>
+            <ul><li><span>Процессор</span><b>Intel Core i5</b></li><li><span>Видеокарта</span><b>GeForce RTX 3060</b></li><li><span>Оперативная память</span><b>16 GB DDR4</b></li><li><span>Монитор</span><b>24” / 144Hz</b></li></ul>
+            <div class="pc-bottom"><strong>12 000 <small>сум / час</small></strong><a href="#prices">Выбрать →</a></div>
+          </div>
+        </article>
+        <article class="pc-card featured">
+          <div class="popular">ПОПУЛЯРНЫЙ ВЫБОР</div>
+          <img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=900&q=85" alt="Современный игровой компьютер">
+          <div class="pc-info"><span class="tag">PRO</span><h3>PRO GAMING PC</h3><p>Больше FPS, высокая скорость и комфорт для серьёзных игроков.</p>
+            <ul><li><span>Процессор</span><b>Intel Core i7</b></li><li><span>Видеокарта</span><b>GeForce RTX 4070</b></li><li><span>Оперативная память</span><b>32 GB DDR5</b></li><li><span>Монитор</span><b>27” / 240Hz</b></li></ul>
+            <div class="pc-bottom"><strong>18 000 <small>сум / час</small></strong><a href="#prices">Выбрать →</a></div>
+          </div>
+        </article>
+        <article class="pc-card">
+          <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=900&q=85" alt="Игровое место с подсветкой">
+          <div class="pc-info"><span class="tag">ULTRA</span><h3>ULTRA PC</h3><p>Максимальная производительность для тех, кто не привык уступать.</p>
+            <ul><li><span>Процессор</span><b>Intel Core i9</b></li><li><span>Видеокарта</span><b>GeForce RTX 4080</b></li><li><span>Оперативная память</span><b>32 GB DDR5</b></li><li><span>Монитор</span><b>27” / 360Hz</b></li></ul>
+            <div class="pc-bottom"><strong>25 000 <small>сум / час</small></strong><a href="#prices">Выбрать →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="vip-section" id="prices">
+      <div class="vip-image"><img src="https://images.unsplash.com/photo-1603481546238-487240415921?auto=format&fit=crop&w=1200&q=85" alt="Комната с игровыми компьютерами и неоновой подсветкой"><div class="vip-stamp">VIP<br><span>ROOM</span></div></div>
+      <div class="vip-content">
+        <div class="eyebrow">ОТДЕЛЬНОЕ ПРОСТРАНСТВО</div>
+        <h2>VIP-КАБИНЕТЫ.<br><span>МАКСИМУМ КОМФОРТА.</span></h2>
+        <p>Играй своей компанией в отдельной комнате. Больше личного пространства, удобные кресла, мощные ПК и атмосфера турнира.</p>
+        <div class="vip-features">
+          <div><span>01</span><p><b>Приватность</b><small>Отдельная комната для вашей команды</small></p></div>
+          <div><span>02</span><p><b>Мощные ПК</b><small>RTX 4070, Core i7, 32 GB RAM</small></p></div>
+          <div><span>03</span><p><b>Комфорт</b><small>Большие столы и игровые кресла</small></p></div>
+        </div>
+        <div class="vip-price"><div><small>VIP-КАБИНЕТ</small><strong>35 000 <small>сум / час за место</small></strong></div><a class="btn btn-primary" href="#contacts">Забронировать →</a></div>
+      </div>
+    </section>
+
+    <section class="section price-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">ПРОЗРАЧНЫЕ ЦЕНЫ</div><h2>ТВОЁ ВРЕМЯ — <span>ТВОЯ ИГРА</span></h2></div>
+        <p>Выбирай удобный формат. Цены указаны в узбекских сумах за одно игровое место.</p>
+      </div>
+      <div class="price-grid">
+        <div class="price-card"><span class="tag">1 ЧАС</span><h3>Быстрый старт</h3><strong>12 000 <small>сум</small></strong><p>Для короткой игровой сессии.</p><a href="#contacts">Забронировать →</a></div>
+        <div class="price-card"><span class="tag">3 ЧАСА</span><h3>Игровой марафон</h3><strong>32 000 <small>сум</small></strong><p>Выгодный вариант для друзей.</p><a href="#contacts">Забронировать →</a></div>
+        <div class="price-card"><span class="tag">5 ЧАСОВ</span><h3>Большая сессия</h3><strong>50 000 <small>сум</small></strong><p>Больше времени за меньшую цену.</p><a href="#contacts">Забронировать →</a></div>
+        <div class="price-card vip-price-card"><span class="tag">VIP</span><h3>VIP-комната</h3><strong>35 000 <small>сум/час</small></strong><p>Цена за одно место в отдельном кабинете.</p><a href="#contacts">Забронировать →</a></div>
+      </div>
+      <p class="note">* Это пример прайс-листа для демонстрационного сайта. Перед публикацией замени цены, характеристики и контакты на реальные данные своего клуба.</p>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div><div class="eyebrow">ТВОИ ЛЮБИМЫЕ ИГРЫ</div><h2>ВСТРЕЧАЕМСЯ <span>В ИГРЕ</span></h2></div>
+        <p>Собирай команду, тренируйся и поднимай свой игровой уровень.</p>
+      </div>
+      <div class="games-grid">
+        <div class="game-card game-one"><div><small>TACTICAL SHOOTER</small><h3>COUNTER-STRIKE 2</h3></div></div>
+        <div class="game-card game-two"><div><small>BATTLE ROYALE</small><h3>FORTNITE</h3></div></div>
+        <div class="game-card game-three"><div><small>COMPETITIVE MOBA</small><h3>DOTA 2</h3></div></div>
+        <div class="game-card game-four"><div><small>TACTICAL 5V5</small><h3>VALORANT</h3></div></div>
+      </div>
+    </section>
+
+    <section class="why-section">
+      <div class="section-heading"><div><div class="eyebrow">ПОЧЕМУ ELITE GAMING?</div><h2>БОЛЬШЕ, ЧЕМ <span>ПРОСТО ИГРА</span></h2></div></div>
+      <div class="why-grid">
+        <div class="why-item"><span>⚡</span><h3>Высокий FPS</h3><p>Мощное железо для плавной картинки и быстрой реакции.</p></div>
+        <div class="why-item"><span>🎧</span><h3>Игровой комфорт</h3><p>Удобные кресла, качественные гарнитуры и большие столы.</p></div>
+        <div class="why-item"><span>🟢</span><h3>Неоновая атмосфера</h3><p>Стильное пространство с зелёной RGB-подсветкой.</p></div>
+        <div class="why-item"><span>🏆</span><h3>Для команд</h3><p>Играй с друзьями, тренируйся и проводи мини-турниры.</p></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacts">
+      <div class="contact-text"><div class="eyebrow">ТВОЁ СЛЕДУЮЩЕЕ ПОБЕДНОЕ МЕСТО</div><h2>ГОТОВ К <span>ИГРЕ?</span></h2><p>Собирай друзей и приходи в ELITE GAMING. Забронируй компьютер заранее!</p>
+        <div class="contact-details"><p><span>⌖</span> Адрес: укажи адрес своего клуба</p><p><span>☎</span> Телефон: +998 88 337 37 46</p><p><span>✈</span> Telegram: <a href="https://t.me/by_s1lent" target="_blank" rel="noopener noreferrer">@by_s1lent</a></p><p><span>◷</span> График: ежедневно, 24/7</p></div>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <h3>БРОНИРОВАНИЕ</h3>
+        <label>Твоё имя<input type="text" id="name" placeholder="Например, Aziz" required></label>
+        <label>Номер телефона<input type="tel" id="phone" placeholder="+998 __ ___ __ __" required></label>
+        <label>Тип места<select id="place"><option>Standard PC</option><option>Pro Gaming PC</option><option>Ultra PC</option><option>VIP-кабинет</option></select></label>
+        <label>Дата и время<input type="datetime-local" id="date" required></label>
+        <button class="btn btn-primary" type="submit">Отправить заявку →</button>
+        <p class="form-message" id="formMessage">Пока это демо-форма. Инструкция по подключению Telegram или Email — в файле README.txt.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home"><span>ELITE</span> GAMING<span class="logo-dot">.</span></a><p>© 2026 ELITE GAMING. ИГРАЙ НА МАКСИМУМЕ.</p><a href="#home">НАВЕРХ ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

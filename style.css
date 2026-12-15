@@ -1,0 +1,189 @@
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--green:#9dff00;--green2:#58d600;--black:#070a07;--panel:#101610;--muted:#9ba49a}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--black);color:#f4f7f1;font-family:Roboto,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263322;background:#080c08ed;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.logo{font:800 21px Orbitron,sans-serif;letter-spacing:1px}.logo span:first-child{color:var(--green)}.logo-dot{color:var(--green)}
+nav{display:flex;gap:30px}nav a{font-size:13px;color:#c6cec2;transition:.3s}nav a:hover{color:var(--green);text-shadow:0 0 12px var(--green)}
+.header-button{font-size:12px;border:1px solid var(--green);padding:12px 18px;color:var(--green);letter-spacing:1px}.header-button span{margin-left:10px}.menu-toggle{display:none;background:none;border:0;color:var(--green);font-size:25px}
+.hero{min-height:690px;padding:90px 7% 75px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;position:relative}
+.eyebrow{font:600 10px Orbitron,sans-serif;letter-spacing:2.5px;color:var(--green);margin-bottom:22px}.live-dot{display:inline-block;width:8px;height:8px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green);margin-right:9px}
+h1,h2,h3{font-family:Orbitron,Arial,sans-serif}h1{font-size:clamp(42px,5.4vw,76px);line-height:1.15;letter-spacing:-2px}h1 span,h2 span{color:var(--green);text-shadow:0 0 20px #8cff0060}
+.hero-content>p,.vip-content>p,.contact-text>p{color:#aab3a6;line-height:1.8;max-width:520px;margin:24px 0 30px;font-size:15px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;font-size:12px;font-weight:700;letter-spacing:1px;transition:.3s;cursor:pointer}.btn-primary{background:var(--green);color:#071000;box-shadow:0 0 20px #8cff0050;border:1px solid var(--green)}.btn-primary:hover{background:#c2ff62;box-shadow:0 0 30px #8cff00a0;transform:translateY(-3px)}.btn-outline{border:1px solid #4b5b43;color:#e6eee1}.btn-outline:hover{border-color:var(--green);color:var(--green)}
+.hero-stats{display:flex;gap:42px;margin-top:55px}.hero-stats div{display:flex;flex-direction:column;gap:7px}.hero-stats strong{font:700 25px Orbitron;color:var(--green)}.hero-stats small{font-size:9px;letter-spacing:1.5px;color:#899386}
+.hero-visual{position:relative;padding:18px}.hero-visual:before{content:"";position:absolute;inset:0;border:1px solid #8cff0070;transform:translate(12px,12px);box-shadow:0 0 30px #8cff0020}.hero-visual img{width:100%;height:440px;object-fit:cover;filter:saturate(.8);position:relative;z-index:1}.image-label{position:absolute;z-index:2;bottom:38px;left:38px;background:#070a07d9;padding:12px 16px;font:600 10px Orbitron;letter-spacing:1px}.floating-card{position:absolute;right:-12px;top:45px;z-index:2;background:#101810;border:1px solid var(--green);padding:17px 20px;box-shadow:0 0 25px #8cff0035;display:flex;flex-direction:column;gap:7px}.floating-card span,.floating-card small{font-size:9px;color:#a4b29d;letter-spacing:1px}.floating-card strong{font:700 15px Orbitron;color:var(--green)}.scroll-hint{position:absolute;bottom:25px;left:7%;font:10px Orbitron;letter-spacing:2px;color:#74806e}.scroll-hint span{color:var(--green);margin-left:12px}
+.glow{position:absolute;width:320px;height:320px;background:#74ff0010;filter:blur(100px);pointer-events:none}.glow-one{top:160px;left:-180px}.glow-two{top:800px;right:-180px}
+.section,.games-section,.why-section{padding:100px 7%;position:relative}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}.section-heading h2,.vip-content h2,.contact-text h2{font-size:clamp(25px,3.4vw,43px);line-height:1.35}.section-heading>p{max-width:350px;color:var(--muted);font-size:13px;line-height:1.8}
+.pc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.pc-card{background:#101610;border:1px solid #263323;position:relative;transition:.35s}.pc-card:hover{transform:translateY(-8px);border-color:var(--green);box-shadow:0 0 25px #8cff0020}.pc-card>img{width:100%;height:210px;object-fit:cover;display:block}.pc-info{padding:25px}.tag{display:inline-block;color:var(--green);font:600 9px Orbitron;letter-spacing:2px;border:1px solid #51732d;padding:7px 10px}.pc-info h3{font-size:18px;margin:16px 0 10px}.pc-info>p{color:var(--muted);font-size:12px;line-height:1.7;min-height:42px}.pc-info ul{list-style:none;margin:20px 0;border-top:1px solid #293328}.pc-info li{display:flex;justify-content:space-between;gap:8px;padding:11px 0;border-bottom:1px solid #293328;font-size:10px}.pc-info li span{color:#899386}.pc-info li b{font-weight:500;text-align:right}.pc-bottom{display:flex;justify-content:space-between;align-items:center}.pc-bottom>strong{font:700 17px Orbitron;color:var(--green)}.pc-bottom small{font:400 9px Roboto;color:#9ba49a}.pc-bottom a,.price-card>a{font-size:11px;color:var(--green)}.featured{border-color:#80c900;box-shadow:0 0 25px #8cff0018}.popular{position:absolute;top:12px;left:12px;background:var(--green);color:#071000;padding:8px 10px;font:700 9px Orbitron;z-index:2}
+.vip-section{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;background:#0c120b;padding:90px 7%;border-top:1px solid #263322;border-bottom:1px solid #263322}.vip-image{position:relative}.vip-image img{width:100%;height:450px;object-fit:cover;border:1px solid #426329}.vip-stamp{position:absolute;right:-25px;bottom:25px;width:105px;height:105px;border-radius:50%;background:var(--green);color:#081000;display:grid;place-content:center;text-align:center;font:800 22px Orbitron;box-shadow:0 0 30px #8cff0080}.vip-stamp span{font-size:11px}.vip-content>p{font-size:13px}.vip-features{margin:28px 0}.vip-features>div{display:flex;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid #273326}.vip-features>div>span{font:700 15px Orbitron;color:var(--green)}.vip-features p{display:flex;flex-direction:column;gap:5px;font-size:13px}.vip-features small{font-size:11px;color:var(--muted)}.vip-price{display:flex;justify-content:space-between;align-items:center;gap:20px}.vip-price>div{display:flex;flex-direction:column;gap:8px}.vip-price>div>small{font-size:9px;color:#a5b09e;letter-spacing:1px}.vip-price strong{font:700 20px Orbitron;color:var(--green)}.vip-price strong small{font:400 10px Roboto;color:#a5b09e}
+.price-section{background:#080c08}.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.price-card{background:#101610;border:1px solid #293728;padding:25px;transition:.3s}.price-card:hover{border-color:var(--green);box-shadow:0 0 20px #8cff0020;transform:translateY(-5px)}.price-card h3{font-size:15px;margin:20px 0}.price-card>strong{font:700 24px Orbitron;color:var(--green)}.price-card>strong small{font:400 10px Roboto;color:#a3ad9c}.price-card p{font-size:11px;color:var(--muted);line-height:1.7;margin:15px 0 25px;min-height:38px}.price-card>a{display:block;border-top:1px solid #2a3827;padding-top:17px}.vip-price-card{border-color:#668f32}.note{margin-top:22px;color:#778273;font-size:10px;line-height:1.6}
+.games-section{background:#0d130c}.games-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.game-card{height:270px;position:relative;background-size:cover;background-position:center;overflow:hidden;border:1px solid #293728;display:flex;align-items:end;padding:20px;transition:.3s}.game-card:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent,#050805ee)}.game-card:hover{transform:translateY(-6px);border-color:var(--green);box-shadow:0 0 22px #8cff0030}.game-card>div{position:relative}.game-card small{font-size:8px;letter-spacing:2px;color:var(--green)}.game-card h3{font-size:15px;margin-top:8px}.game-one{background-image:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=80')}.game-two{background-image:url('https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?auto=format&fit=crop&w=700&q=80')}.game-three{background-image:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=80')}.game-four{background-image:url('https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=700&q=80')}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.why-item{padding:25px;background:#101610;border:1px solid #273326}.why-item>span{font-size:27px;filter:drop-shadow(0 0 8px #8cff00)}.why-item h3{font-size:14px;margin:18px 0 10px}.why-item p{font-size:11px;color:var(--muted);line-height:1.8}
+.contact-section{padding:95px 7%;background:#0d130c;display:grid;grid-template-columns:1fr 1fr;gap:10%;border-top:1px solid #263322}.contact-text>p{font-size:13px}.contact-details{margin-top:35px}.contact-details p{font-size:12px;color:#aeb8a8;margin:18px 0}.contact-details span{color:var(--green);font-size:18px;margin-right:12px}.booking-form{background:#111911;border:1px solid #33452b;padding:32px;box-shadow:0 0 35px #8cff0010}.booking-form h3{font-size:18px;color:var(--green);margin-bottom:25px}.booking-form label{display:block;font-size:10px;color:#aeb8a8;margin:17px 0}.booking-form input,.booking-form select{display:block;width:100%;margin-top:9px;padding:14px;background:#080c08;border:1px solid #34412f;color:white;outline:none;font:12px Roboto}.booking-form input:focus,.booking-form select:focus{border-color:var(--green);box-shadow:0 0 10px #8cff0025}.booking-form .btn{width:100%;margin-top:10px}.form-message{font-size:10px;color:#899386;line-height:1.6;margin-top:14px}
+footer{padding:28px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid #263322}footer p,footer>a:last-child{font-size:9px;letter-spacing:1px;color:#82907c}
+@media(max-width:950px){nav{gap:15px}.header{padding:0 4%}.hero,.section,.games-section,.why-section,.vip-section,.contact-section{padding-left:5%;padding-right:5%}.pc-grid{grid-template-columns:repeat(2,1fr)}.price-grid{grid-template-columns:repeat(2,1fr)}.games-grid,.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.header{height:70px}.header-button{display:none}.menu-toggle{display:block}nav{display:none;position:absolute;top:70px;left:0;width:100%;padding:20px;background:#080c08;flex-direction:column;border-bottom:1px solid #34452c}nav.open{display:flex}.hero{grid-template-columns:1fr;padding-top:65px;gap:40px}.hero-visual img{height:300px}.hero-stats{gap:25px}.hero-stats strong{font-size:20px}.section,.games-section,.why-section{padding-top:70px;padding-bottom:70px}.section-heading{display:block}.section-heading>p{margin-top:18px}.pc-grid{grid-template-columns:1fr}.vip-section,.contact-section{grid-template-columns:1fr;padding-top:65px;padding-bottom:65px}.vip-image img{height:300px}.vip-content{margin-top:25px}.price-grid{grid-template-columns:1fr 1fr}.games-grid{grid-template-columns:1fr 1fr}.game-card{height:210px;padding:13px}.game-card h3{font-size:11px}.why-grid{grid-template-columns:1fr 1fr}.vip-price{align-items:flex-start;flex-direction:column}.scroll-hint{display:none}footer{flex-wrap:wrap}footer p{order:3;width:100%}}
+@media(max-width:420px){.price-grid,.games-grid,.why-grid{grid-template-columns:1fr}.hero-stats{gap:16px}.hero-stats strong{font-size:18px}.hero-stats small{font-size:8px}.booking-form{padding:22px}.floating-card{right:-5px;top:25px}.hero h1{font-size:43px}}
+
+
+/* Дополнительная мобильная оптимизация */
+img { max-width: 100%; }
+button, input, select { font: inherit; }
+.booking-form input, .booking-form select { min-width: 0; }
+@media (max-width: 700px) {
+  body { overflow-x: hidden; }
+  .header { padding: 0 5%; }
+  .logo { font-size: 17px; }
+  nav { gap: 0; }
+  nav a { padding: 12px 4px; font-size: 14px; }
+  .hero { min-height: auto; padding-top: 52px; padding-bottom: 65px; }
+  .hero-content { min-width: 0; }
+  .hero h1 { font-size: clamp(37px, 10vw, 54px); letter-spacing: -1.5px; }
+  .hero-content > p { font-size: 14px; }
+  .hero-actions .btn { flex: 1 1 145px; padding: 14px 12px; font-size: 10px; }
+  .hero-visual { margin-right: 7px; }
+  .hero-visual img { height: clamp(230px, 65vw, 340px); }
+  .floating-card { right: -7px; padding: 12px 14px; }
+  .image-label { bottom: 30px; left: 28px; }
+  .section-heading h2, .vip-content h2, .contact-text h2 { font-size: clamp(24px, 7vw, 34px); }
+  .pc-card > img { height: 195px; }
+  .pc-info { padding: 20px; }
+  .pc-info li { font-size: 10px; }
+  .vip-stamp { width: 82px; height: 82px; right: -8px; font-size: 17px; }
+  .price-card { padding: 18px 14px; }
+  .price-card > strong { font-size: 19px; }
+  .games-grid { gap: 10px; }
+  .game-card { min-width: 0; }
+  .booking-form { width: 100%; min-width: 0; }
+  footer { padding: 25px 5%; }
+}
+@media (max-width: 380px) {
+  .hero-stats { justify-content: space-between; gap: 8px; }
+  .hero-stats strong { font-size: 17px; }
+  .hero-stats small { font-size: 7px; letter-spacing: 1px; }
+  .price-grid { grid-template-columns: 1fr; }
+  .games-grid, .why-grid { grid-template-columns: 1fr; }
+  .game-card { height: 230px; }
+  .pc-info li { align-items: flex-start; }
+  .pc-info li b { max-width: 55%; }
+  .vip-price strong { font-size: 18px; }
+}
+
+/* Улучшенная адаптация ELITE GAMING для планшетов и телефонов */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+img { display: block; max-width: 100%; }
+input, select, button { max-width: 100%; }
+
+@media (max-width: 1024px) {
+  .hero { gap: 28px; }
+  .hero-stats { gap: 24px; }
+  .pc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .price-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .games-grid, .why-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vip-section, .contact-section { gap: 35px; }
+}
+
+@media (max-width: 700px) {
+  html { scroll-padding-top: 72px; }
+  .header { height: 68px; padding: 0 18px; }
+  .logo { font-size: 17px; }
+  .menu-toggle { display: block; padding: 8px; cursor: pointer; }
+  .header-button { display: none; }
+  nav {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 12px 20px 18px;
+    background: #080c08;
+    border-bottom: 1px solid #34452c;
+    flex-direction: column;
+    gap: 0;
+  }
+  nav.open { display: flex; }
+  nav a { display: block; padding: 14px 4px; font-size: 14px; border-bottom: 1px solid #1d291b; }
+  .hero { min-height: auto; grid-template-columns: minmax(0, 1fr); padding: 48px 20px 58px; gap: 34px; }
+  .hero-content, .hero-visual { min-width: 0; width: 100%; }
+  .hero h1 { font-size: clamp(35px, 9vw, 54px); line-height: 1.12; letter-spacing: -1px; overflow-wrap: anywhere; }
+  .eyebrow { font-size: 9px; line-height: 1.7; letter-spacing: 1.5px; }
+  .hero-content > p { font-size: 14px; line-height: 1.7; }
+  .hero-actions { display: grid; grid-template-columns: 1fr; }
+  .hero-actions .btn { width: 100%; min-height: 48px; }
+  .hero-stats { justify-content: space-between; gap: 10px; margin-top: 34px; }
+  .hero-stats strong { font-size: clamp(17px, 5vw, 23px); }
+  .hero-stats small { font-size: 7px; letter-spacing: 1px; }
+  .hero-visual { padding: 10px; margin: 0; }
+  .hero-visual:before { transform: translate(6px, 6px); }
+  .hero-visual img { height: clamp(220px, 65vw, 340px); }
+  .floating-card { right: -4px; top: 22px; padding: 10px 12px; }
+  .floating-card strong { font-size: 12px; }
+  .image-label { left: 22px; bottom: 22px; font-size: 8px; }
+  .section, .games-section, .why-section { padding: 65px 20px; }
+  .section-heading { display: block; margin-bottom: 28px; }
+  .section-heading h2, .vip-content h2, .contact-text h2 { font-size: clamp(23px, 6.5vw, 34px); }
+  .section-heading > p { margin-top: 14px; font-size: 12px; }
+  .pc-grid, .price-grid, .games-grid, .why-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .pc-card, .price-card, .why-item { min-width: 0; }
+  .pc-card > img { height: 210px; }
+  .pc-info { padding: 20px; }
+  .pc-info li { font-size: 11px; }
+  .vip-section, .contact-section { grid-template-columns: minmax(0, 1fr); padding: 60px 20px; gap: 30px; }
+  .vip-image img { height: clamp(220px, 65vw, 330px); }
+  .vip-stamp { width: 78px; height: 78px; right: -5px; bottom: 15px; font-size: 16px; }
+  .vip-content { margin: 0; min-width: 0; }
+  .vip-price { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .vip-price .btn { width: 100%; }
+  .price-card { padding: 22px; }
+  .price-card p { min-height: 0; }
+  .game-card { height: 230px; padding: 18px; }
+  .game-card h3 { font-size: 15px; }
+  .contact-text, .booking-form { min-width: 0; width: 100%; }
+  .booking-form { padding: 22px 18px; }
+  .booking-form input, .booking-form select { width: 100%; min-width: 0; font-size: 16px; }
+  .booking-form .btn { min-height: 48px; }
+  footer { padding: 24px 20px; flex-wrap: wrap; gap: 14px; }
+  footer p { order: 3; width: 100%; line-height: 1.6; }
+  .scroll-hint { display: none; }
+}
+
+@media (max-width: 380px) {
+  .hero, .section, .games-section, .why-section, .vip-section, .contact-section { padding-left: 15px; padding-right: 15px; }
+  .hero h1 { font-size: 34px; }
+  .hero-stats { gap: 6px; }
+  .hero-stats small { font-size: 6px; }
+  .pc-info li { align-items: flex-start; }
+  .pc-info li b { max-width: 58%; overflow-wrap: anywhere; }
+  .vip-price strong { font-size: 17px; }
+  .booking-form { padding: 18px 14px; }
+  footer { padding-left: 15px; padding-right: 15px; }
+}
+
+/* Language switcher */
+.language-switcher{display:flex;align-items:center;gap:5px;margin-left:auto;margin-right:14px;padding:4px;border:1px solid rgba(142,255,0,.28);border-radius:8px;background:rgba(10,16,8,.8)}
+.language-switcher button{border:0;background:transparent;color:#b7c0b0;padding:7px 9px;border-radius:5px;font:700 12px 'Roboto',sans-serif;cursor:pointer;transition:.2s}
+.language-switcher button:hover,.language-switcher button.active{background:#a6ff00;color:#101500}
+@media(max-width:950px){.language-switcher{margin-left:auto;margin-right:10px}.header-button{display:none}}
+@media(max-width:700px){.header{gap:8px}.language-switcher{margin-left:auto;margin-right:0}.language-switcher button{padding:7px 8px}.menu-toggle{margin-left:2px}}
+
+
+/* Center the main navigation on desktop; keep the mobile dropdown unchanged. */
+@media (min-width: 701px) {
+  .header { position: sticky; }
+  .header nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 700px) {
+  .header nav { left: 0; transform: none; }
+}
+.contact-details a { color: #a6ff00; transition: .2s; }
+.contact-details a:hover { text-shadow: 0 0 10px #9dff00; }
